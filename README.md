@@ -10,8 +10,8 @@ A dataset does not have one effective sample size. In our document experiment, t
 **[SureStop](https://github.com/ACNoonan/surestop)** · `pip install surestop`\
 Stop bad training runs early, with a conformal bound on how often you stop a good one. Measured on 400 LoRA fine-tuning runs under a pre-registered protocol. Ships as an Optuna pruner in OptunaHub.
 
-**[LOVE / AIGVE-60K reproduction](https://github.com/ACNoonan/love-repro-aigve60k)**\
-Independent reproduction of an ICML 2026 paper. 5 of 6 claims reproduced on one A100.
+**[Mondrian Decomp 1](https://github.com/ACNoonan/mondrian-decomp-1)** · [series](https://adamnoonan.xyz/art/mondrian-decomp/) · [weights](https://huggingface.co/adamcnoonan/mondrian-decomp-1-lora)\
+75 paintings, each a p5.js sketch written by an open model and chosen by hand from thousands of generations. Every sketch re-renders its painting pixel for pixel.
 
 **[Soothsayer](https://github.com/ACNoonan/soothsayer)**\
 You pick the coverage level, and the oracle returns the price band that empirically delivers it. Validated on 12 years of weekend gaps across 10 tickers.
