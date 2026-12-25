@@ -7,6 +7,9 @@ I work on calibrated uncertainty: when a model says 85%, does 85% happen?
 **[The Exceedance Design Effect](https://arxiv.org/abs/2608.21262)** · [code and Lean proofs](https://github.com/ACNoonan/exceedance-design-effect)\
 A dataset does not have one effective sample size. In our document experiment, the same 1,000 rows carried about 217 independent observations' worth of information at the median, and about 621 at the 95th percentile. The number of rows is a property of the dataset. The effective sample size belongs to the analysis.
 
+**[Task-Conditional Skill Attribution](https://doi.org/10.5281/zenodo.25642555)** · [code and rollouts](https://github.com/ACNoonan/task-conditional-skill-attribution)\
+Agent skills are task-conditional, so averaging across tasks breaks both noise bounds and skill rankings. Across 36,480 rollouts and four model families, real diagnostic skills beat token-matched irrelevant rules by 22–31 points, while irrelevant text shifts abstention in opposite directions across labs. A free per-task noise plug-in removes the 2–4× over-subtraction in ASSAY's bound and recovers cross-lab skill transfer.
+
 **[SureStop](https://github.com/ACNoonan/surestop)** · `pip install surestop`\
 Stop bad training runs early, with a conformal bound on how often you stop a good one. Measured on 400 LoRA fine-tuning runs under a pre-registered protocol. Ships as an Optuna pruner in OptunaHub.
 
