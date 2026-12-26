@@ -4,7 +4,7 @@ I work on calibrated uncertainty: when a model says 85%, does 85% happen?
 
 ## Research
 
-**[The Exceedance Design Effect](https://arxiv.org/abs/2608.21262)** · [code and Lean proofs](https://github.com/ACNoonan/exceedance-design-effect)\
+**[The Exceedance Design Effect](https://arxiv.org/abs/2608.21262)** · [Zenodo v12](https://doi.org/10.5281/zenodo.21595640) · [code and Lean proofs](https://github.com/ACNoonan/exceedance-design-effect) · 3 citations\
 A dataset does not have one effective sample size. In our document experiment, the same 1,000 rows carried about 217 independent observations' worth of information at the median, and about 621 at the 95th percentile. The number of rows is a property of the dataset. The effective sample size belongs to the analysis.
 
 **[Task-Conditional Skill Attribution](https://doi.org/10.5281/zenodo.25642555)** · [code and rollouts](https://github.com/ACNoonan/task-conditional-skill-attribution)\
