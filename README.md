@@ -10,9 +10,6 @@ A dataset does not have one effective sample size. In our document experiment, t
 **[Task-Conditional Skill Attribution](https://doi.org/10.5281/zenodo.25642555)** · [code and rollouts](https://github.com/ACNoonan/task-conditional-skill-attribution)\
 Agent skills are task-conditional, so averaging across tasks breaks both noise bounds and skill rankings. Across 36,480 rollouts and four model families, real diagnostic skills beat token-matched irrelevant rules by 22–31 points, while irrelevant text shifts abstention in opposite directions across labs. A free per-task noise plug-in removes the 2–4× over-subtraction in ASSAY's bound and recovers cross-lab skill transfer.
 
-**[Clustered Batches Cost Training Steps](https://doi.org/10.5281/zenodo.25130593)** · [verification package](https://github.com/ACNoonan/clustered-batches)\
-Measures the Kish design effect directly on language-model SGD gradients across correlated chunks, documents, and rollouts. Clustered 8×8 and 4×16 batches cost 16% and 35% more steps in a 16M GPT and land inside pre-registered bands (23–28% and 49–60%) in a 124M model; GRPO prompt rollouts show near-zero gradient correlation (DEFF 1.005), whereas on-policy distillation restores it (1.213–2.00).
-
 **[Clustered batches cost training steps](https://doi.org/10.5281/zenodo.25130593)** · [code and run outputs](https://github.com/ACNoonan/clustered-batches)\
 A batch's gradient noise shrinks like 1/B only if its examples are independent, and chunks of one document are not. Measured on the gradients themselves, two chunks of a Wikipedia article correlate at about 0.055 late in training of a 16M GPT. A batch of 64 built as 8 articles × 8 chunks then needs 16% more steps to a target loss than a shuffled batch, and in a 124M model the cost landed inside bands written before the run (23–28% more steps). In GRPO on one 0.5B model the effect is absent, and on-policy distillation brings it back.
 
