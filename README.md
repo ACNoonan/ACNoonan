@@ -1,6 +1,6 @@
 # Adam Noonan
 
-I work on calibrated uncertainty: when a model says 85%, does 85% happen?
+Basically, I figure out what data is actually worth. It's usually less than the row count.
 
 ## Research
 
