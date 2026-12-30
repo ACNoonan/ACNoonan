@@ -15,6 +15,7 @@ A batch's gradient noise shrinks like 1/B only if its examples are independent, 
 
 ## Systems
 
+- **[scs-certify](https://github.com/ACNoonan/scs-certify)** (`cargo install scs-certify`) · Zero-dependency Rust Shortest Common Superstring solver with exact per-instance optimality certificates (`W_max`, `W_sam`, `LB_Rauzy`, `AP_open`, pure-Rust exact BnB).
 - **[surestop](https://github.com/ACNoonan/surestop)** (`pip install surestop`) · Conformal early-stopping guard for training runs, measured on 400 LoRA runs and shipped as an OptunaHub pruner.
 - **[scryer](https://github.com/ACNoonan/scryer)** · Rust data platform that writes versioned, deduplicated Parquet for market research.
 - **[solana-dlmm-meteora](https://github.com/ACNoonan/solana-dlmm-meteora)** · Pure-Rust swap math for Meteora's DLMM, with no RPC.
