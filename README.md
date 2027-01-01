@@ -1,6 +1,6 @@
 # Adam Noonan
 
-Basically, I figure out what data is actually worth. It's usually less than the row count.
+Basically, I figure out what data is actually worth. 
 
 ## Research
 
